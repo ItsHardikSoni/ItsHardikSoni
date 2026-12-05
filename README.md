@@ -178,6 +178,9 @@ A web-based event management platform developed to streamline college event regi
     alt="GitHub Contribution Streak"
   />
 </p>
+---
+
+[![ItsHardikSoni's GitHub badges](https://gitshine.com/badges/ItsHardikSoni)](https://gitshine.com/stats/ItsHardikSoni#badges)
 
 ---
 
