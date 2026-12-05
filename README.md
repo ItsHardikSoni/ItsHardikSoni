@@ -182,6 +182,7 @@ A web-based event management platform developed to streamline college event regi
 <p align="center">
     <img src="https://gitshine.com/badges/ItsHardikSoni" alt="ItsHardikSoni's GitHub badges" />
 </p>
+
 ---
 
 ## 🏆 GitHub Achievements
