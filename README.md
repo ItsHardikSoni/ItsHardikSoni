@@ -228,6 +228,15 @@ A web-based event management platform developed to streamline college event regi
   <a href="https://wakatime.com/@e2b37f3b-0cfd-4385-98b3-fc4443926f79"><img src="https://wakatime.com/badge/user/e2b37f3b-0cfd-4385-98b3-fc4443926f79.svg" alt="Total time coded since Dec 8 2026" /></a>
 </p>
 
+<p align="center">
+  <a href="https://wakatime.com/@e2b37f3b-0cfd-4385-98b3-fc4443926f79">
+    <img
+      src="https://github-readme-stats.vercel.app/api/wakatime?username=e2b37f3b-0cfd-4385-98b3-fc4443926f79&layout=compact&theme=default&hide_border=true"
+      alt="WakaTime Coding Stats"
+    />
+  </a>
+</p>
+
 ---
 
 <p align="center">
