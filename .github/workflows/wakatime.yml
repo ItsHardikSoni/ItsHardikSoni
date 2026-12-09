@@ -1,0 +1,44 @@
+name: Update WakaTime Stats
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/wakatime.yml"
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-charts:
+    name: Generate WakaTime SVG Cards
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ensure wakatime-output branch exists
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! git ls-remote --exit-code --heads "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" wakatime-output >/dev/null 2>&1; then
+            mkdir -p /tmp/init-wakatime-branch
+            cd /tmp/init-wakatime-branch
+            git init
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout --orphan wakatime-output
+            git commit --allow-empty -m "chore: initialize wakatime-output branch"
+            git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" wakatime-output
+          fi
+
+      - name: Generate WakaTime SVG
+        uses: AndrewDongminYoo/wakatime-svg@v1.4.0
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH_NAME: "wakatime-output"
+          IMAGES_FOLDER: "generated"
+          COMMIT_MESSAGE: "chore: update wakatime svg"

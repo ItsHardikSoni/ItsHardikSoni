@@ -231,8 +231,14 @@ A web-based event management platform developed to streamline college event regi
 <p align="center">
   <a href="https://wakatime.com/@e2b37f3b-0cfd-4385-98b3-fc4443926f79">
     <img
-      src="https://github-readme-stats.vercel.app/api/wakatime?username=e2b37f3b-0cfd-4385-98b3-fc4443926f79&layout=compact&theme=default&hide_border=true"
-      alt="WakaTime Coding Stats"
+      width="49%"
+      src="https://raw.githubusercontent.com/ItsHardikSoni/ItsHardikSoni/wakatime-output/generated/languages.svg"
+      alt="WakaTime Top Languages"
+    />
+    <img
+      width="49%"
+      src="https://raw.githubusercontent.com/ItsHardikSoni/ItsHardikSoni/wakatime-output/generated/projects.svg"
+      alt="WakaTime Top Projects"
     />
   </a>
 </p>
