@@ -21,7 +21,7 @@ I believe in continuous learning, problem-solving, and building software that so
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imhardiksoni/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/its.hardiksoni/)
 [![X](https://img.shields.io/badge/X-Follow%20Me-000000?style=flat&logo=x&logoColor=white)](https://x.com/imHardikSoni)
-[![Reddit Karma](https://shields.io)](https://www.reddit.com/user/iamHardikSoni/)
+[![Reddit Karma](https://img.shields.io/badge/reddit/user-karma)](https://www.reddit.com/user/iamHardikSoni/)
 
 ---
 
