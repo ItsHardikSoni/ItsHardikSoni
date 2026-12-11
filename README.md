@@ -221,6 +221,29 @@ A web-based event management platform developed to streamline college event regi
 
 ---
 
+# AI Context for Ayush
+
+## Profile
+- Name: Ayush
+- Location: Bengaluru, Karnataka, India
+- Languages: English (primary), Hindi (secondary)
+- Timezone: Asia/Kolkata
+- Job title: Software Developer
+- About me: Hey! I'm Ayush, I am a passionate software developer with a strong background in both front\-end and back\-end technologies. I graduated with a degree in Computer Application from Amity University, where I honed my skills in programming languages such as Java, Python, and JavaScript.
+- Interests: Cricket, Music, Video Games, Adventure Travel, Coding, Traveling
+
+## Online Presence
+\[Gravatar Profile\]: [gravatar.com/imhardiksoni](https://gravatar.com/imhardiksoni)
+\[GitHub\]: [github.com/ItsHardikSoni](https://github.com/ItsHardikSoni)
+\[GitLab\]: [gitlab.com/ItsHardikSoni](https://gitlab.com/ItsHardikSoni)
+\[LinkedIn\]: [www.linkedin.com/in/imhardiksoni](https://www.linkedin.com/in/imhardiksoni)
+\[Reddit\]: [www.reddit.com/user/iamHardikSoni/](https://www.reddit.com/user/iamHardikSoni/)
+\[Threads\]: [threads.net/its.hardiksoni](https://threads.net/its.hardiksoni)
+\[X\]: [x.com/imHardikSoni](https://x.com/imHardikSoni)
+\[Contact Form\]: [gravatar.com/imhardiksoni/contact](https://gravatar.com/imhardiksoni/contact)
+
+---
+
 ## 📈 Profile Activity
 
 <p align="center">
