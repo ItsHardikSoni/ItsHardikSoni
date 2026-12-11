@@ -21,6 +21,7 @@ I believe in continuous learning, problem-solving, and building software that so
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imhardiksoni/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/its.hardiksoni/)
 [![X](https://img.shields.io/badge/X-Follow%20Me-000000?style=flat&logo=x&logoColor=white)](https://x.com/imHardikSoni)
+[![Reddit Karma](https://shields.io)](https://www.reddit.com/user/iamHardikSoni/)
 
 ---
 
@@ -218,29 +219,6 @@ A web-based event management platform developed to streamline college event regi
     />
   </picture>
 </p>
-
----
-
-# AI Context for Ayush
-
-## Profile
-- Name: Ayush
-- Location: Bengaluru, Karnataka, India
-- Languages: English (primary), Hindi (secondary)
-- Timezone: Asia/Kolkata
-- Job title: Software Developer
-- About me: Hey! I'm Ayush, I am a passionate software developer with a strong background in both front\-end and back\-end technologies. I graduated with a degree in Computer Application from Amity University, where I honed my skills in programming languages such as Java, Python, and JavaScript.
-- Interests: Cricket, Music, Video Games, Adventure Travel, Coding, Traveling
-
-## Online Presence
-\[Gravatar Profile\]: [gravatar.com/imhardiksoni](https://gravatar.com/imhardiksoni)
-\[GitHub\]: [github.com/ItsHardikSoni](https://github.com/ItsHardikSoni)
-\[GitLab\]: [gitlab.com/ItsHardikSoni](https://gitlab.com/ItsHardikSoni)
-\[LinkedIn\]: [www.linkedin.com/in/imhardiksoni](https://www.linkedin.com/in/imhardiksoni)
-\[Reddit\]: [www.reddit.com/user/iamHardikSoni/](https://www.reddit.com/user/iamHardikSoni/)
-\[Threads\]: [threads.net/its.hardiksoni](https://threads.net/its.hardiksoni)
-\[X\]: [x.com/imHardikSoni](https://x.com/imHardikSoni)
-\[Contact Form\]: [gravatar.com/imhardiksoni/contact](https://gravatar.com/imhardiksoni/contact)
 
 ---
 
